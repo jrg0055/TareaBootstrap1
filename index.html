@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -9,45 +9,51 @@
     <title>Grid de Bootstrap 5</title>
   </head>
   <body>
-    <div class="container">
-		<header>
-			<div class="row text-white mx-auto">
-				<div class="col-12">
-					<h1>Header</h1>
-					<p>12 columnas</p>
-				</div>
-			</div>
-		</header>
-		<div class="row gx-0 align-items-center  contenedor-main">
-			
-			<div class="col-8">
-				<main class="ps-3">
-					<h1>MAIN</h1>
-					<p>8 Columnas</p>
-					<p>
-						Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veritatis
-						commodi sequi pariatur aspernatur hic necessitatibus harum corporis
-						unde suscipit dolores, odit distinctio reiciendis, cupiditate, magnam
-						architecto facere amet? Nihil, ratione.
-					</p>
-					<p>
-						Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam 
-						aliquam reprehenderit fugit natus, quasi dolorum adipisci hic soluta, 
-						doloremque cumque sunt! Velit voluptatum vitae rerum labore officiis 
-						aliquid. Velit, iste?
-					</p>
-				</main>
-			</div>
-			<div class="col-4">
-				<aside class="ps-3">
-					<h1>ASIDE</h1>
-					<p>4 Columnas</p>
-				</aside>
-			</div>
-		</div>
 
+    <!-- Contenedor que envuelve todo -->
+    <div class="container">
+
+    <!-- Header que ocupa todo el ancho -->
+		  <header> 
+			  <div class="row text-white mx-auto">
+				  <div class="col-12">
+					  <h1>Header</h1>
+					  <p>12 columnas</p>
+				  </div>
+			  </div>
+		  </header>
+
+      <!-- Fila que contiene el main y el aside, responsive para que cambien en formatos móviles. -->
+		  <div class="row gx-0 align-items-center  contenedor-main">
+			  <div class="col-md-8">
+				  <main class="ps-3">
+					  <h1>MAIN</h1>
+					  <p>8 Columnas</p>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veritatis
+              commodi sequi pariatur aspernatur hic necessitatibus harum corporis
+              unde suscipit dolores, odit distinctio reiciendis, cupiditate, magnam
+              architecto facere amet? Nihil, ratione.
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam 
+              aliquam reprehenderit fugit natus, quasi dolorum adipisci hic soluta, 
+              doloremque cumque sunt! Velit voluptatum vitae rerum labore officiis 
+              aliquid. Velit, iste?
+            </p>
+				  </main>
+			  </div>
+			  <div class="col-md-4">
+				  <aside class="ps-3">
+					  <h1>ASIDE</h1>
+					  <p>4 Columnas</p>
+				  </aside>
+			  </div>
+		  </div>
+
+      <!-- Div que contiene los bloques de 3 columnas cada uno, que cambia en formatos móviles para ocupar todo el ancho y hacerlo responsive -->
       <div class="row widgets mx-auto justify-content-between">
-        <div class="col-3">
+        <div class="col-md-3">
           <p>3 Columnas</p>
           <p>
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque quasi
@@ -56,7 +62,7 @@
             repellat amet veritatis? Minus, quidem?
           </p>
         </div>
-        <div class="col-3">
+        <div class="col-md-3">
           <p>3 Columnas</p>
           <p>
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque quasi
@@ -65,7 +71,7 @@
             repellat amet veritatis? Minus, quidem?
           </p>
         </div>
-        <div class="col-3">
+        <div class="col-md-3">
           <p>3 Columnas</p>
           <p>
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque quasi
@@ -75,14 +81,16 @@
           </p>
         </div>
       </div>
+
+      <!-- Footer que ocupa todo el ancho -->
 	  	<footer>
-        	<div class="row text-white ps-3">
-				<div class="col-12">
-					<h1>Footer</h1>
-          			<p>12 columnas</p>
-				</div>
-        	</div>
-		</footer>
+        <div class="row text-white ps-3">
+				  <div class="col-12">
+					  <h1>Footer</h1>
+            <p>12 columnas</p>
+				  </div>
+        </div>
+		  </footer>
     </div>
     <script src="js/bootstrap.bundle.min.js"></script>
   </body>
